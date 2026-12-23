@@ -1,0 +1,69 @@
+[
+  {
+    "number": "Д-101",
+    "counterparty": "ООО Север",
+    "subject": "Поставка серверного оборудования",
+    "amount": 850000,
+    "deadline": "2026-11-30",
+    "status": "исполняется",
+    "responsible": "Иванов В.И.",
+    "stages": [
+      {"name": "Подписание", "done": true},
+      {"name": "Поставка", "done": true},
+      {"name": "Приёмка", "done": false}
+    ]
+  },
+  {
+    "number": "Д-102",
+    "counterparty": "АО Вектор",
+    "subject": "Сопровождение информационной системы",
+    "amount": 240000,
+    "deadline": "2026-12-15",
+    "status": "просрочен",
+    "responsible": "Петрова А.С.",
+    "stages": [
+      {"name": "Подписание", "done": true},
+      {"name": "Оказание услуг", "done": false}
+    ]
+  },
+  {
+    "number": "Д-103",
+    "counterparty": "ИП Смирнов",
+    "subject": "Разработка регламента договорной работы",
+    "amount": 90000,
+    "deadline": "2027-01-20",
+    "status": "исполняется",
+    "responsible": "Иванов В.И.",
+    "stages": [
+      {"name": "Подписание", "done": true},
+      {"name": "Подготовка регламента", "done": false}
+    ]
+  },
+  {
+    "number": "Д-104",
+    "counterparty": "ООО Горизонт",
+    "subject": "Аренда офисного помещения",
+    "amount": 1200000,
+    "deadline": "2026-10-01",
+    "status": "исполнен",
+    "responsible": "Сидоров П.П.",
+    "stages": [
+      {"name": "Подписание", "done": true},
+      {"name": "Оплата", "done": true},
+      {"name": "Акт", "done": true}
+    ]
+  },
+  {
+    "number": "Д-105",
+    "counterparty": "ПАО Орбита",
+    "subject": "Поставка лицензий ПО",
+    "amount": 460000,
+    "deadline": "2026-12-05",
+    "status": "просрочен",
+    "responsible": "Петрова А.С.",
+    "stages": [
+      {"name": "Подписание", "done": true},
+      {"name": "Передача лицензий", "done": false}
+    ]
+  }
+]
